@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Projects — 市村の研究・構想公開サイト（原型）</title>
+<style>
+  :root{--ink:#1c2430;--muted:#5b6572;--line:#e3e7ee;--bg:#f7f8fa;--card:#fff;--accent:#2f5d3a;--accent2:#7a4b12;--chip:#eef3ee}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.75}
+  a{color:var(--accent)}
+  .banner{background:#fff4d6;border-bottom:1px solid #ecd28a;padding:.5rem 1rem;text-align:center;font-size:.85rem}
+  header.hero{background:linear-gradient(135deg,#20362a,#2f5d3a 60%,#476b35);color:#fff;padding:4rem 1.25rem 3rem}
+  .wrap{max-width:960px;margin:0 auto}
+  .hero h1{font-size:2rem;margin:.2rem 0 .6rem;line-height:1.35}
+  .hero p.lead{font-size:1.05rem;opacity:.95;max-width:42em}
+  .hero .who{opacity:.85;font-size:.9rem;letter-spacing:.08em}
+  main{padding:2rem 1.25rem 3rem}
+  h2{font-size:1.35rem;margin:2.2rem 0 .8rem;border-bottom:2px solid var(--line);padding-bottom:.3rem}
+  h2:first-child{margin-top:0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.1rem .9rem}
+  .card h3{margin:.45rem 0 .35rem;font-size:1.08rem}
+  .card p{margin:.2rem 0 .6rem;color:var(--muted);font-size:.92rem}
+  .badge{display:inline-block;font-size:.72rem;font-weight:700;padding:.12rem .55rem;border-radius:999px;background:var(--chip);color:var(--accent)}
+  .badge.concept{background:#fdf0dc;color:var(--accent2)}
+  .card a.more{font-size:.88rem;font-weight:600;text-decoration:none}
+  section.project{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.4rem;margin:1.2rem 0}
+  section.project h3{margin:.3rem 0 .4rem;font-size:1.25rem}
+  section.project .desc{color:var(--ink)}
+  .layers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.9rem;margin-top:1rem}
+  .layer{border:1px solid var(--line);border-radius:10px;padding:.85rem .95rem;background:#fcfcfd}
+  .layer h4{margin:0 0 .45rem;font-size:.95rem}
+  .layer h4 span{font-size:.72rem;color:#fff;background:var(--accent);border-radius:999px;padding:.1rem .5rem;margin-right:.4rem;vertical-align:.12em}
+  .layer.memo h4 span{background:#8a94a3}.layer.journal h4 span{background:#476b35}.layer.report h4 span{background:#2f5d3a}
+  .layer ul{margin:.2rem 0;padding-left:1.1rem;font-size:.88rem;color:var(--muted)}
+  .layer li{margin:.3rem 0}
+  .layer .date{color:var(--ink);font-weight:600;font-size:.8rem}
+  .join{background:#eef3ee;border:1px solid #cfdccf;border-radius:12px;padding:1.4rem}
+  footer{padding:2rem 1.25rem;color:var(--muted);font-size:.85rem;text-align:center}
+  .small{font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="banner">これは原型（プロトタイプ）です。掲載内容は実在のプロジェクトの記録をもとにしていますが、文章は順次整えていきます。</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="who">HIKARU ICHIMURA — RESEARCH PROJECTS</div>
+    <h1>埋もれている価値を見つけて、<br>使える・動ける状態にする。</h1>
+    <p class="lead">自分の研究や構想を、未完成の段階から公開する場所です。プロジェクトごとに、メモ・研究日誌・レポートの3層で記録を積み上げています。協力者やスポンサーと出会うことを目的としています — これは転職用ポートフォリオではありません。</p>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+<h2>プロジェクト</h2>
+<div class="grid">
+  <div class="card"><span class="badge">実装・実験中</span><h3>AI支援型の物々交換・スキル交換サービス</h3><p>AIとの対話で「提供できること」「求めていること」を言語化し、交換相手を見つける。現在のACTIVEプロジェクト。</p><a class="more" href="#exchange">詳細を見る →</a></div>
+  <div class="card"><span class="badge">運用中</span><h3>VoiceThink</h3><p>声で考えを残す、個人用の音声記録アプリ。実装済みで、Android実機で使っている。</p><a class="more" href="#voicethink">詳細を見る →</a></div>
+  <div class="card"><span class="badge">実装・実験中</span><h3>ゲーム型家計簿（つみき家計簿）</h3><p>支出1件を1つのブロックとして、月の予算の壁に配置していく配置パズル型の家計簿。</p><a class="more" href="#tsumiki">詳細を見る →</a></div>
+  <div class="card"><span class="badge">実装・実験中</span><h3>Workgraph Studio</h3><p>AIワークフローを組織図として定義し、型検査済みの実行計画へコンパイルする環境。コンパイラ試作M1〜M4実装済み。</p><a class="more" href="#workgraph">詳細を見る →</a></div>
+  <div class="card"><span class="badge concept">構想</span><h3>ギルド</h3><p>社会課題や依頼に、スポンサーの資金・実行者の能力・成果をつなぐ仕組み。長期構想。</p><a class="more" href="#guild">詳細を見る →</a></div>
+</div>
+
+<h2>プロジェクト詳細</h2>
+<p class="small">各プロジェクトは「メモ → 研究日誌 → レポート」の3層で構成されます。下の層が積み上がり、上の層へまとまっていきます。3層とも公開します。</p>
+
+<section class="project" id="exchange">
+  <span class="badge">実装・実験中</span>
+  <h3>AI支援型の物々交換・スキル交換サービス</h3>
+  <p class="desc">AIとの対話を通じて、自分が提供できること・求めていることを言語化し、交換相手を見つけるサービス。必要なら現金で調整する。実際の人との対話・交換による検証を重視する。人類学の贈与・交換・信頼の読書が土台にある。</p>
+  <div class="layers">
+    <div class="layer report"><h4><span>レポート</span>成果物</h4><ul><li>実験キット（知人1人に送る文面・聞くこと・記録メモ）を用意。成功基準は「交換成立」ではなく反応1件（2026-11-29）</li></ul></div>
+    <div class="layer journal"><h4><span>研究日誌</span>記録</h4><ul><li><span class="date">2026-11-23</span> 『その日暮らしの人類学』読了。贈与・交換・信頼をテーマに読書を継続中</li></ul></div>
+    <div class="layer memo"><h4><span>メモ</span>断片</h4><ul><li>交換サービスはギルド構想の一部を確かめる社会実験、という位置づけ</li><li>本・ジャンク品など、ジャンルを少しずつ広げる案</li></ul></div>
+  </div>
+</section>
+
+<section class="project" id="voicethink">
+  <span class="badge">運用中</span>
+  <h3>VoiceThink</h3>
+  <p class="desc">声で考えを残す個人用の音声記録アプリ。実装済みで、Androidへの導入・起動・録音を実機確認している。<a href="https://github.com/Hikaru-Ichimura/voiceThink">GitHub</a></p>
+  <div class="layers">
+    <div class="layer report"><h4><span>レポート</span>成果物</h4><ul><li>UI刷新：Material Design準拠で全画面を刷新し、PRをマージ（2026-11-27）</li></ul></div>
+    <div class="layer journal"><h4><span>研究日誌</span>記録</h4><ul><li><span class="date">2026-11-28</span> 刷新版APKのビルド成功、実機への受け渡し完了</li></ul></div>
+    <div class="layer memo"><h4><span>メモ</span>断片</h4><ul><li>セッション開始は「会話を始める」、「話す」は録音ボタン、と役割を分けた</li></ul></div>
+  </div>
+</section>
+
+<section class="project" id="tsumiki">
+  <span class="badge">実装・実験中</span>
+  <h3>ゲーム型家計簿（つみき家計簿）</h3>
+  <p class="desc">1か月を1枚の壁として、支出1件＝1ブロックを配置していく家計簿。ブロックの大きさと形は金額で決まり、壁の面積がその月の予算と一致する。完全オフライン。<a href="https://github.com/Hikaru-Ichimura/daily-block-budget">GitHub</a></p>
+  <div class="layers">
+    <div class="layer report"><h4><span>レポート</span>成果物</h4><ul><li>要件定義書 v1：主軸は落下操作ではなく「配置パズル型」と確定（2026-11-28）</li></ul></div>
+    <div class="layer journal"><h4><span>研究日誌</span>記録</h4><ul><li><span class="date">2026-11-28</span> 配置プロトタイプを実装（ドラッグ配置・タップ回転・ゴースト表示）。実機フィードバック待ち</li></ul></div>
+    <div class="layer memo"><h4><span>メモ</span>断片</h4><ul><li>欲しいのは「ぷよぷよ」そのものではなく、形が噛み合ってハマる感触と、置く場所を自分で決められること</li></ul></div>
+  </div>
+</section>
+
+<section class="project" id="workgraph">
+  <span class="badge">実装・実験中</span>
+  <h3>Workgraph Studio（agent-composition-system）</h3>
+  <p class="desc">Agent・Artifact・Control Flowを組織図として定義し、型検査済みのAI WorkflowとExecution Planへコンパイルする構築・検証環境。<a href="https://github.com/Hikaru-Ichimura/agent-composition-system">GitHub</a></p>
+  <div class="layers">
+    <div class="layer report"><h4><span>レポート</span>成果物</h4><ul><li>コンパイラ試作 M1〜M4 実装済み</li></ul></div>
+    <div class="layer journal"><h4><span>研究日誌</span>記録</h4><ul><li>監視ツールや構造編集スタジオとは別の、独立プロジェクトとして整理（2026-11-27）</li></ul></div>
+    <div class="layer memo"><h4><span>メモ</span>断片</h4><ul><li>AIで仕事の進め方がどう変わるか、という問いと地続き</li></ul></div>
+  </div>
+</section>
+
+<section class="project" id="guild">
+  <span class="badge concept">構想</span>
+  <h3>ギルド</h3>
+  <p class="desc">社会課題や依頼に、スポンサーの資金・実行者の能力・成果をつなぐ仕組み。実行者は自分の利益や活躍機会として参加する。長期構想であり、交換サービスはその一部を確かめる社会実験という位置づけ。</p>
+  <div class="layers">
+    <div class="layer report"><h4><span>レポート</span>成果物</h4><ul><li>まだない。構想段階のため、レポートはこれから</li></ul></div>
+    <div class="layer journal"><h4><span>研究日誌</span>記録</h4><ul><li>貢献型SNS／課題解決プラットフォーム（Mission→Project→Task→Contribution）という近い以前の構想がある。同一と確定していないので分けて保持</li></ul></div>
+    <div class="layer memo"><h4><span>メモ</span>断片</h4><ul><li>依頼同士の関係も見えるようにしたい</li></ul></div>
+  </div>
+</section>
+
+<h2>協力・支援について</h2>
+<div class="join">
+  <p>各プロジェクトは進行中です。手伝ってみたい、支援したいと思った方は、ぜひ声をかけてください。</p>
+  <p class="small">連絡方法は準備中です（原型のため未掲載）。協力者の名前は、本人の許諾を得て各プロジェクトに掲載します。</p>
+</div>
+
+<h2>このサイトについて</h2>
+<p class="small">未完成でも掲載し、「進行中」であることを明示する方針で運営します。要件定義は <a href="docs/requirements.md">docs/requirements.md</a> に置いています。</p>
+
+</div>
+</main>
+<footer>Research Projects — Hikaru Ichimura / 原型（プロトタイプ）</footer>
+</body>
+</html>
